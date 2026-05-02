@@ -1,0 +1,28 @@
+server:
+  port: ${APP_BACKEND_PORT:31887}
+
+spring:
+  application:
+    name: h5platform
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/${MYSQL_DATABASE:ai_review_h5}?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&connectTimeout=1000&socketTimeout=2000
+    username: ${MYSQL_USERNAME:root}
+    password: ${MYSQL_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      initialization-fail-timeout: -1
+      connection-timeout: 1000
+      validation-timeout: 1000
+      maximum-pool-size: 8
+      minimum-idle: 0
+
+h5platform:
+  assessment:
+    config-file: ../h5-prototype/assessment.config.json
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+  type-handlers-package: com.yourname.h5platform.typehandler

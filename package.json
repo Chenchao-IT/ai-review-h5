@@ -1,0 +1,16 @@
+{
+  "name": "ai-review-h5",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Config-driven H5 assessment prototype and platform planning.",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve-static.mjs apps/h5-prototype 31743",
+    "check": "node --check apps/h5-prototype/assessment.config.js && node --check apps/h5-prototype/app.js && node --check tools/serve-static.mjs && node --check tools/check-config.mjs && node --check tools/generate-assessment-seed.mjs && node --check tools/smoke-backend.mjs && node tools/check-config.mjs",
+    "db:seed:sql": "node tools/generate-assessment-seed.mjs",
+    "smoke:backend": "node tools/smoke-backend.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

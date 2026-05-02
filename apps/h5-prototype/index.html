@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Review H5 - Agile Revenue Diagnostic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="screen screen-active landing-screen" data-screen="landing">
+        <header class="topbar">
+          <div class="brand">REVOPS//AUDIT</div>
+          <button class="icon-button" type="button" data-go="pricing" aria-label="Open pricing">
+            $
+          </button>
+        </header>
+
+        <div class="hero">
+          <div class="feature-row">
+            <span class="feature-tag">SPRINT RISK MODEL</span>
+            <span class="feature-tag">ARR LEAKAGE MAP</span>
+          </div>
+          <h1>ALIGN VELOCITY WITH REVENUE.</h1>
+          <p>
+            Convert delivery signals into a tactical roadmap for agile maturity,
+            monetization sequencing, and revenue recovery.
+          </p>
+          <button class="primary-button" type="button" data-start>INITIATE AUDIT</button>
+        </div>
+
+        <div class="terminal" aria-label="Audit terminal output">
+          <div class="terminal-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <pre id="terminalText"></pre>
+        </div>
+
+        <footer class="sticky-cta">
+          <span>5 SIGNALS</span>
+          <span>90 SEC</span>
+          <span>ROADMAP OUTPUT</span>
+        </footer>
+      </section>
+
+      <section class="screen assessment-screen" data-screen="assessment">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <header class="assessment-header">
+          <button class="icon-button" type="button" data-go="landing" aria-label="Back to landing">
+            &lt;
+          </button>
+          <span id="questionCounter">[01/05]</span>
+        </header>
+        <div class="question-wrap">
+          <p class="eyebrow" id="questionCategory">FLOW</p>
+          <h2 id="questionTitle"></h2>
+          <div class="option-list" id="optionList"></div>
+        </div>
+      </section>
+
+      <section class="screen results-screen" data-screen="results">
+        <header class="topbar">
+          <div class="brand">SCORECARD</div>
+          <button class="icon-button" type="button" data-go="landing" aria-label="Restart">
+            R
+          </button>
+        </header>
+
+        <div class="score-panel">
+          <svg viewBox="0 0 160 160" class="score-ring" aria-hidden="true">
+            <circle cx="80" cy="80" r="68" class="ring-bg"></circle>
+            <circle cx="80" cy="80" r="68" class="ring-value" id="scoreRing"></circle>
+          </svg>
+          <div class="score-copy">
+            <span class="eyebrow">MATURITY SCORE</span>
+            <strong id="maturityScore">0</strong>
+            <span id="scoreStatus">CALCULATING</span>
+          </div>
+        </div>
+
+        <div class="alert-banner">Revenue Leakage Detected in Sprint Cycles.</div>
+
+        <div class="metric-grid">
+          <article class="metric-card">
+            <span>DELIVERY DRAG</span>
+            <strong id="metricDrag">0%</strong>
+          </article>
+          <article class="metric-card">
+            <span>DISCOVERY GAP</span>
+            <strong id="metricDiscovery">0%</strong>
+          </article>
+          <article class="metric-card">
+            <span>MONETIZATION LAG</span>
+            <strong id="metricRevenue">0 W</strong>
+          </article>
+          <article class="metric-card">
+            <span>ROADMAP CONFIDENCE</span>
+            <strong id="metricConfidence">0%</strong>
+          </article>
+        </div>
+
+        <button class="primary-button" type="button" data-go="roadmap">BUILD TIMELINE</button>
+      </section>
+
+      <section class="screen roadmap-screen" data-screen="roadmap">
+        <header class="topbar">
+          <div class="brand">TACTICAL TIMELINE</div>
+          <button class="icon-button" type="button" data-go="results" aria-label="Back to results">
+            &lt;
+          </button>
+        </header>
+
+        <div class="roadmap-shell">
+          <div class="lane-labels">
+            <span>SPRINT 01</span>
+            <span>SPRINT 02</span>
+            <span>SPRINT 03</span>
+          </div>
+          <div class="timeline" id="timeline">
+            <div class="milestone" style="left: 250px"></div>
+            <div class="milestone" style="left: 520px"></div>
+            <div class="lane">
+              <button class="task-node dev" type="button" style="left: 20px" data-node="instrumentation">
+                <strong>Event Taxonomy</strong>
+                <span>+18% signal clarity</span>
+              </button>
+              <button class="task-node money" type="button" style="left: 300px" data-node="pricing">
+                <strong>Export Paywall</strong>
+                <span>+$49 motion</span>
+              </button>
+            </div>
+            <div class="lane">
+              <button class="task-node dev" type="button" style="left: 120px" data-node="scoring">
+                <strong>Scoring Engine</strong>
+                <span>-32% manual analysis</span>
+              </button>
+              <button class="task-node dev" type="button" style="left: 580px" data-node="dashboard">
+                <strong>Ops Dashboard</strong>
+                <span>funnel visibility</span>
+              </button>
+            </div>
+            <div class="lane">
+              <button class="task-node money" type="button" style="left: 210px" data-node="lead">
+                <strong>Lead Capture</strong>
+                <span>+21% qualified trials</span>
+              </button>
+              <button class="task-node money" type="button" style="left: 470px" data-node="sales">
+                <strong>Sales Trigger</strong>
+                <span>enterprise handoff</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button class="secondary-button" type="button" data-go="pricing">EXPORT OPTIONS</button>
+      </section>
+
+      <section class="screen pricing-screen" data-screen="pricing">
+        <header class="topbar">
+          <div class="brand">ACCESS</div>
+          <button class="icon-button" type="button" data-go="landing" aria-label="Close pricing">
+            X
+          </button>
+        </header>
+
+        <div class="pricing-stack">
+          <article class="tier-card">
+            <span class="tier-label">STARTER</span>
+            <strong>$0</strong>
+            <ul>
+              <li>Interactive diagnostic</li>
+              <li>Basic maturity score</li>
+              <li>In-browser roadmap preview</li>
+            </ul>
+            <button class="secondary-button" type="button" data-go="assessment">RUN FREE</button>
+          </article>
+
+          <article class="tier-card active-tier">
+            <span class="pro-badge">PRO</span>
+            <span class="tier-label">OPERATOR</span>
+            <strong>$49</strong>
+            <ul>
+              <li>PDF roadmap export</li>
+              <li>Premium benchmark model</li>
+              <li>Board-ready revenue leakage summary</li>
+            </ul>
+            <button class="primary-button" type="button">UPGRADE</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="bottom-sheet" id="bottomSheet" aria-hidden="true">
+      <button type="button" class="sheet-close" id="sheetClose" aria-label="Close detail">X</button>
+      <span class="eyebrow" id="sheetMeta">NODE</span>
+      <h3 id="sheetTitle"></h3>
+      <p id="sheetBody"></p>
+    </div>
+
+    <script src="assessment.config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
